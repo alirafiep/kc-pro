@@ -1,0 +1,6 @@
+{
+  "name": "NADVERSE – The Living Village",
+  "description": "A 3D online multiplayer open-world Kerala village life simulation game with farming, 30+ vehicles, customizable houses, shops, businesses, interactive map, and real-time multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
